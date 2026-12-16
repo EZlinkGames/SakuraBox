@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- MPC Smash: a penguin face on the game's red badge -->
+  <circle cx="32" cy="32" r="30" fill="#e63946" stroke="#1d2340" stroke-width="4"/>
+  <path d="M10 44 L18 38 M54 44 L46 38 M32 6 L32 13" stroke="#f4b41a" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="32" cy="36" rx="19" ry="20" fill="#1d2340"/>
+  <path d="M32 24 C20 22 15 32 17 41 C19 50 26 53 32 53 C38 53 45 50 47 41 C49 32 44 22 32 24 Z" fill="#fffaf1"/>
+  <circle cx="25.5" cy="36" r="4" fill="#1d2340"/>
+  <circle cx="38.5" cy="36" r="4" fill="#1d2340"/>
+  <circle cx="26.8" cy="34.6" r="1.4" fill="#ffffff"/>
+  <circle cx="39.8" cy="34.6" r="1.4" fill="#ffffff"/>
+  <path d="M27 42 L37 42 L32 48 Z" fill="#f4a300" stroke="#1d2340" stroke-width="1.5" stroke-linejoin="round"/>
+</svg>
