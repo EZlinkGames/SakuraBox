@@ -365,7 +365,9 @@
     .shogi    { --accent: #8a5a36; --shell-a: #fffaf1; --shell-b: #ead3b4; --edge: #6e4a33; --label-rot: .5deg; }
     .baseball { --accent: #36707f; --shell-a: #f7fdff; --shell-b: #c7e1e6; --edge: #3e5e68; --label-rot: -.6deg; }
     .smash    { --accent: #b04f7c; --shell-a: #fff9fb; --shell-b: #f1bfd3; --edge: #7a4561; --label-rot: .3deg; }
+    .singapore { --accent: #c8102e; --shell-a: #fffdf6; --shell-b: #cfe3e8; --edge: #2a5f63; --label-rot: .4deg; }
     .radio    { --accent: #8a4f9e; --shell-a: #fffaff; --shell-b: #e2cdee; --edge: #5f3f6e; --label-rot: -.3deg; }
+    .singapore { --accent: #c8102e; --shell-a: #fffdf6; --shell-b: #f2e2c4; --edge: #6b4a3a; --label-rot: .4deg; }
 
     /* radio thumbnail equalizer */
     .eqbar { transform-box: fill-box; transform-origin: 50% 100%; animation: eqbar 1.1s ease-in-out infinite; }
@@ -528,7 +530,9 @@
           <button class="chip" data-filter="strategy">Strategy</button>
           <button class="chip" data-filter="sports">Sports</button>
           <button class="chip" data-filter="arcade">Arcade</button>
+          <button class="chip" data-filter="lifesim">Life sim</button>
           <button class="chip" data-filter="music">Music</button>
+          <button class="chip" data-filter="lifesim">Life sim</button>
         </div>
       </div>
 
@@ -1197,6 +1201,153 @@
             </div>
           </a>
 
+          <!-- ================= SINGAPORE ================= -->
+          <a class="cartridge singapore" data-genre="sim" href="https://ezlinkgames.github.io/Singapore/">
+            <i class="grip l"></i><i class="grip r"></i><i class="screw"></i>
+            <div class="label">
+              <svg class="thumb" viewBox="0 0 320 200" role="img" aria-label="Singapore: an HDB block, kopitiam and MRT in Toa Payoh with the city skyline behind">
+                <defs>
+                  <radialGradient id="sgSky" cx=".5" cy="1.2" r="1.2">
+                    <stop offset="0" stop-color="#f6c28b"/>
+                    <stop offset=".25" stop-color="#f3a27a"/>
+                    <stop offset=".6" stop-color="#9fd3e6"/>
+                    <stop offset="1" stop-color="#cfeaf2"/>
+                  </radialGradient>
+                  <pattern id="sgTile" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+                    <rect width="10" height="10" fill="#f3e6c8"/>
+                    <rect width="5" height="5" fill="#0f7c7a"/><rect x="5" y="5" width="5" height="5" fill="#0f7c7a"/>
+                  </pattern>
+                </defs>
+
+                <rect width="320" height="200" fill="url(#sgSky)"/>
+                <circle cx="250" cy="52" r="16" fill="#fff3c9" opacity=".85"/>
+                <g fill="#fff" opacity=".7"><ellipse cx="70" cy="34" rx="22" ry="6"/><ellipse cx="88" cy="30" rx="14" ry="5"/><ellipse cx="200" cy="24" rx="18" ry="5"/></g>
+
+                <!-- skyline silhouette (like the title screen) -->
+                <g fill="#2a2622" opacity=".35">
+                  <rect x="0" y="92" width="22" height="40"/><rect x="26" y="80" width="16" height="52"/>
+                  <!-- Marina Bay Sands -->
+                  <rect x="156" y="62" width="9" height="70"/><rect x="170" y="62" width="9" height="70"/><rect x="184" y="62" width="9" height="70"/>
+                  <path d="M152 59 L200 57 L203 61 L198 64 L153 64Z"/>
+                  <!-- Singapore Flyer -->
+                  <circle cx="222" cy="92" r="22" fill="none" stroke="#2a2622" stroke-width="2"/>
+                  <path d="M214 132 L222 92 L230 132" fill="none" stroke="#2a2622" stroke-width="2"/>
+                  <!-- Supertrees -->
+                  <path d="M250 132 L252 104 L242 94 L266 94 L256 104 L258 132Z"/><path d="M270 132 L272 112 L264 104 L284 104 L276 112 L278 132Z"/>
+                  <rect x="292" y="84" width="14" height="48"/><rect x="308" y="96" width="12" height="36"/>
+                </g>
+
+                <!-- HDB block (Blk 177) -->
+                <g>
+                  <rect x="40" y="52" width="96" height="6" fill="#b8b2a6"/>
+                  <rect x="66" y="44" width="14" height="9" fill="#9e978a"/>
+                  <rect x="40" y="58" width="96" height="74" fill="#f2e6cf"/>
+                  <g fill="#b98f6a">
+                    <rect x="44" y="62" width="88" height="6"/><rect x="44" y="75" width="88" height="6"/><rect x="44" y="88" width="88" height="6"/><rect x="44" y="101" width="88" height="6"/>
+                  </g>
+                  <g fill="#e56f4a"><rect x="40" y="68" width="96" height="1.5"/><rect x="40" y="81" width="96" height="1.5"/><rect x="40" y="94" width="96" height="1.5"/><rect x="40" y="107" width="96" height="1.5"/></g>
+                  <g fill="#4f6f7c">
+                    <rect x="50" y="63" width="6" height="3"/><rect x="66" y="63" width="6" height="3"/><rect x="104" y="63" width="6" height="3"/><rect x="120" y="63" width="6" height="3"/>
+                    <rect x="50" y="76" width="6" height="3"/><rect x="66" y="76" width="6" height="3"/><rect x="104" y="76" width="6" height="3"/><rect x="120" y="76" width="6" height="3"/>
+                    <rect x="50" y="89" width="6" height="3"/><rect x="66" y="89" width="6" height="3"/><rect x="104" y="89" width="6" height="3"/><rect x="120" y="89" width="6" height="3"/>
+                    <rect x="50" y="102" width="6" height="3"/><rect x="66" y="102" width="6" height="3"/><rect x="104" y="102" width="6" height="3"/><rect x="120" y="102" width="6" height="3"/>
+                  </g>
+                  <!-- laundry poles -->
+                  <g><line x1="52" y1="70" x2="64" y2="70" stroke="#cfcfcf"/><rect x="53" y="70" width="2" height="4" fill="#e74c3c"/><rect x="56" y="70" width="2" height="4" fill="#3498db"/><rect x="59" y="70" width="2" height="4" fill="#f1c40f"/>
+                     <line x1="108" y1="83" x2="122" y2="83" stroke="#cfcfcf"/><rect x="109" y="83" width="2" height="4" fill="#ecf0f1"/><rect x="112" y="83" width="2" height="4" fill="#9b59b6"/><rect x="115" y="83" width="2" height="4" fill="#1abc9c"/>
+                     <line x1="70" y1="96" x2="84" y2="96" stroke="#cfcfcf"/><rect x="71" y="96" width="2" height="4" fill="#3498db"/><rect x="74" y="96" width="2" height="4" fill="#e74c3c"/></g>
+                  <!-- lift core with block number -->
+                  <rect x="84" y="54" width="12" height="62" fill="#e56f4a"/>
+                  <text x="90" y="62" text-anchor="middle" fill="#fff" font-family="Bahnschrift, Segoe UI, sans-serif" font-size="5.5" font-weight="700">177</text>
+                  <!-- void deck -->
+                  <rect x="40" y="116" width="96" height="16" fill="#5d5a54"/>
+                  <g fill="#d8d0bf"><rect x="44" y="118" width="4" height="14"/><rect x="62" y="118" width="4" height="14"/><rect x="80" y="118" width="4" height="14"/><rect x="98" y="118" width="4" height="14"/><rect x="116" y="118" width="4" height="14"/><rect x="130" y="118" width="4" height="14"/></g>
+                  <text x="108" y="126" text-anchor="middle" fill="#f5f0e6" font-family="Bahnschrift, Segoe UI, sans-serif" font-size="5" font-weight="700">BLK 177</text>
+                </g>
+
+                <!-- MRT entrance -->
+                <g>
+                  <rect x="226" y="112" width="44" height="22" fill="#8a9399"/>
+                  <path d="M222 115 Q248 92 274 115 L274 118 L222 118Z" fill="#aad7e6" opacity=".9"/>
+                  <rect x="222" y="117" width="52" height="3" fill="#3c464c"/>
+                  <rect x="234" y="121" width="28" height="13" fill="#1d2327"/>
+                  <g fill="#4b555b"><rect x="235" y="124" width="26" height="1"/><rect x="235" y="127" width="26" height="1"/><rect x="235" y="130" width="26" height="1"/></g>
+                  <rect x="226" y="121" width="7" height="7" fill="#fff"/>
+                  <path d="M227 122 L232 122 L229.5 124.5Z M227 127 L232 127 L229.5 124.5Z" fill="#d42e12"/>
+                  <rect x="236" y="104" width="24" height="6" fill="#fff"/>
+                  <text x="248" y="108.6" text-anchor="middle" fill="#222" font-family="Bahnschrift, Segoe UI, sans-serif" font-size="3.8" font-weight="700">TOA PAYOH</text>
+                  <rect x="236" y="99" width="7" height="4" fill="#e1251b"/><rect x="244" y="99" width="7" height="4" fill="#009645"/>
+                </g>
+
+                <!-- Kopitiam -->
+                <g>
+                  <path d="M142 104 L218 104 L222 112 L138 112Z" fill="#b94a2e"/>
+                  <g stroke="#a63d24" stroke-width="1"><line x1="142" y1="106" x2="218" y2="106"/><line x1="140" y1="109" x2="220" y2="109"/></g>
+                  <rect x="142" y="112" width="76" height="22" fill="#e9e2cd"/>
+                  <rect x="152" y="113" width="56" height="7" fill="#b71c1c"/>
+                  <text x="180" y="118.2" text-anchor="middle" fill="#ffe082" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="4.6" font-weight="800">咖啡店 KOPITIAM</text>
+                  <g fill="#2e5d3e"><rect x="142" y="112" width="3" height="22"/><rect x="161" y="112" width="3" height="22"/><rect x="179" y="112" width="3" height="22"/><rect x="197" y="112" width="3" height="22"/><rect x="215" y="112" width="3" height="22"/></g>
+                  <g><rect x="148" y="122" width="10" height="4" fill="#ef5350"/><rect x="166" y="122" width="10" height="4" fill="#42a5f5"/><rect x="184" y="122" width="10" height="4" fill="#66bb6a"/><rect x="202" y="122" width="10" height="4" fill="#ffa726"/></g>
+                  <g fill="#f5f5f5"><rect x="150" y="128" width="8" height="3"/><rect x="170" y="128" width="8" height="3"/><rect x="190" y="128" width="8" height="3"/></g>
+                  <g><rect x="147" y="131" width="2" height="3" fill="#e53935"/><rect x="160" y="131" width="2" height="3" fill="#1e88e5"/><rect x="186" y="131" width="2" height="3" fill="#e53935"/><rect x="200" y="131" width="2" height="3" fill="#1e88e5"/></g>
+                </g>
+
+                <!-- rain tree -->
+                <rect x="20" y="114" width="4" height="20" fill="#5b4632"/>
+                <g fill="#3f8f4e"><ellipse cx="22" cy="110" rx="18" ry="9"/><ellipse cx="14" cy="106" rx="9" ry="6"/><ellipse cx="30" cy="105" rx="10" ry="6" fill="#4ca35c"/></g>
+
+                <!-- ground + teal line -->
+                <rect x="0" y="134" width="320" height="10" fill="#c9c1ad"/>
+                <rect x="0" y="134" width="320" height="2" fill="#0f7c7a"/>
+
+                <!-- player walking -->
+                <g transform="translate(150 140)">
+                  <ellipse cx="0" cy="3" rx="5" ry="1.4" fill="#000" opacity=".2"/>
+                  <rect x="-2.5" y="-7" width="5" height="7" rx="1.5" fill="#c8102e"/>
+                  <rect x="-2" y="0" width="1.6" height="3" fill="#2a2622"/><rect x=".4" y="0" width="1.6" height="3" fill="#2a2622"/>
+                  <circle cx="0" cy="-9.5" r="2.6" fill="#f1c7a8"/>
+                  <path d="M-2.6 -10 Q0 -13.5 2.6 -10Z" fill="#2a2622"/>
+                </g>
+
+                <!-- Peranakan tile band -->
+                <rect x="0" y="144" width="320" height="10" fill="url(#sgTile)"/>
+                <rect x="0" y="144" width="320" height="1.4" fill="#2a2622"/><rect x="0" y="152.6" width="320" height="1.4" fill="#2a2622"/>
+
+                <!-- title -->
+                <rect x="0" y="154" width="320" height="46" fill="#fbf6ea"/>
+                <text x="160" y="164" text-anchor="middle" fill="#c8102e" font-family="Bahnschrift, Segoe UI, sans-serif" font-size="6" font-weight="700" letter-spacing="3">A HEARTLAND LIFE SIM</text>
+                <text x="160" y="190" text-anchor="middle" fill="#fff" font-family="Constantia, Georgia, serif" font-size="26" font-weight="700" letter-spacing="3" transform="translate(0 2)">SINGAPORE</text>
+                <text x="160" y="190" text-anchor="middle" fill="#2a2622" font-family="Constantia, Georgia, serif" font-size="26" font-weight="700" letter-spacing="3">SINGAPORE</text>
+
+                <!-- HUD: clock card -->
+                <g transform="translate(8 8)">
+                  <rect width="58" height="30" rx="5" fill="#fbf6ea" stroke="#2a2622" stroke-width="1.2"/>
+                  <rect x=".6" y=".6" width="56.8" height="3.4" rx="2" fill="url(#sgTile)"/>
+                  <text x="6" y="12" fill="#2a2622" font-family="Constantia, Georgia, serif" font-size="4.6" font-weight="700">Mon 4 Jan 2027</text>
+                  <text x="6" y="23" fill="#2a2622" font-family="Bahnschrift, Segoe UI, sans-serif" font-size="10" font-weight="700">07:00</text>
+                  <text x="42" y="23" font-size="8">☀️</text>
+                  <text x="6" y="28.4" fill="#0f7c7a" font-family="Bahnschrift, Segoe UI, sans-serif" font-size="3.6" font-weight="700" letter-spacing=".5">TOA PAYOH</text>
+                </g>
+                <!-- HUD: money + EZ-Link -->
+                <g transform="translate(254 8)">
+                  <rect width="58" height="26" rx="5" fill="#fbf6ea" stroke="#2a2622" stroke-width="1.2"/>
+                  <text x="5" y="10" fill="#7b7266" font-family="Segoe UI, sans-serif" font-size="4.5">Cash</text>
+                  <text x="53" y="11" text-anchor="end" fill="#14633f" font-family="Bahnschrift, Segoe UI, sans-serif" font-size="8" font-weight="700">S$500</text>
+                  <rect x="5" y="15" width="16" height="8" rx="1.5" fill="#1aa0dc"/>
+                  <text x="13" y="20.4" text-anchor="middle" fill="#fff" font-family="Bahnschrift, sans-serif" font-size="3.2" font-weight="700">EZ-Link</text>
+                  <text x="53" y="21.5" text-anchor="end" fill="#2a2622" font-family="Bahnschrift, Segoe UI, sans-serif" font-size="6" font-weight="700">S$20</text>
+                </g>
+              </svg>
+              <div class="label-strip"><span class="brand">SAKURABOX</span><span>SBX-005</span></div>
+            </div>
+            <div class="card-info">
+              <div class="row"><span class="game-type">Life sim</span><span class="players">1 player</span></div>
+              <h3 class="game-title">Singapore</h3>
+              <p class="game-description">Move into a 6 × 6 m room in Toa Payoh. Pay rent, find work, eat at hawker centres and ride the MRT across the city.</p>
+              <span class="play-label"><span>Insert cartridge</span><span aria-hidden="true">→</span></span>
+            </div>
+          </a>
+
           <!-- ================= SAKURABOX RADIO ================= -->
           <a class="cartridge radio" data-genre="music" href="https://ezlinkgames.github.io/SakuraBoxRadio/">
             <i class="grip l"></i><i class="grip r"></i><i class="screw"></i>
@@ -1292,6 +1443,152 @@
               document.getElementById('radioPixelsShadow').innerHTML = html;
             })();
           </script>
+
+          <!-- ================= SINGAPORE ================= -->
+          <a class="cartridge singapore" data-genre="lifesim" href="https://ezlinkgames.github.io/Singapore/">
+            <i class="grip l"></i><i class="grip r"></i><i class="screw"></i>
+            <div class="label">
+              <svg class="thumb" viewBox="0 0 320 200" role="img" aria-label="Singapore: a Toa Payoh HDB block, the dragon playground and an MRT train at sunset">
+                <defs>
+                  <radialGradient id="sgSky" cx=".5" cy="1.2" r="1.25">
+                    <stop offset="0" stop-color="#f6c28b"/>
+                    <stop offset=".25" stop-color="#f3a27a"/>
+                    <stop offset=".6" stop-color="#9fd3e6"/>
+                    <stop offset="1" stop-color="#cfeaf2"/>
+                  </radialGradient>
+                  <pattern id="sgTile" width="10" height="10" patternUnits="userSpaceOnUse">
+                    <rect width="10" height="10" fill="#f3e6c8"/>
+                    <path d="M5 0 L10 5 L5 10 L0 5Z" fill="#0f7c7a"/>
+                    <circle cx="5" cy="5" r="1.4" fill="#d9a521"/>
+                  </pattern>
+                  <pattern id="sgMosaic" width="6" height="6" patternUnits="userSpaceOnUse">
+                    <rect width="3" height="3" fill="#d9472b"/><rect x="3" width="3" height="3" fill="#f3b33d"/>
+                    <rect y="3" width="3" height="3" fill="#f7e27a"/><rect x="3" y="3" width="3" height="3" fill="#d9472b"/>
+                  </pattern>
+                </defs>
+
+                <rect width="320" height="200" fill="url(#sgSky)"/>
+                <circle cx="252" cy="96" r="20" fill="#ffe6b0" opacity=".9"/>
+
+                <!-- far skyline: Marina Bay Sands + towers -->
+                <g fill="#8fb3c2" opacity=".75">
+                  <rect x="180" y="70" width="12" height="50"/><rect x="196" y="62" width="10" height="58"/>
+                  <rect x="276" y="74" width="14" height="46"/><rect x="294" y="84" width="10" height="36"/>
+                  <rect x="214" y="64" width="9" height="56"/><rect x="230" y="64" width="9" height="56"/><rect x="246" y="64" width="9" height="56"/>
+                  <path d="M208 60 Q232 54 262 58 L262 64 L208 64Z"/>
+                </g>
+
+                <!-- HDB slab block -->
+                <g>
+                  <rect x="14" y="44" width="130" height="8" fill="#b8b2a6"/>
+                  <rect x="50" y="34" width="18" height="12" fill="#9e978a"/>
+                  <rect x="14" y="52" width="130" height="92" fill="#efe3c6"/>
+                  <g fill="#7f7663" opacity=".55">
+                    <rect x="20" y="58" width="118" height="8"/><rect x="20" y="74" width="118" height="8"/>
+                    <rect x="20" y="90" width="118" height="8"/><rect x="20" y="106" width="118" height="8"/>
+                    <rect x="20" y="122" width="118" height="8"/>
+                  </g>
+                  <g fill="#2fa38f">
+                    <rect x="14" y="66" width="130" height="2"/><rect x="14" y="82" width="130" height="2"/>
+                    <rect x="14" y="98" width="130" height="2"/><rect x="14" y="114" width="130" height="2"/>
+                    <rect x="14" y="130" width="130" height="2"/>
+                  </g>
+                  <!-- lit windows + doors -->
+                  <g fill="#ffd982">
+                    <rect x="34" y="60" width="7" height="4"/><rect x="98" y="76" width="7" height="4"/><rect x="122" y="92" width="7" height="4"/>
+                    <rect x="34" y="108" width="7" height="4"/><rect x="78" y="124" width="7" height="4"/>
+                  </g>
+                  <!-- lift core with block number -->
+                  <rect x="70" y="48" width="14" height="96" fill="#2fa38f"/>
+                  <text x="77" y="58" text-anchor="middle" fill="#fff" font-family="Bahnschrift, Segoe UI, sans-serif" font-size="7" font-weight="700">177</text>
+                  <!-- laundry poles -->
+                  <g stroke="#cfcfcf" stroke-width="1"><line x1="24" y1="70" x2="52" y2="70"/><line x1="96" y1="102" x2="126" y2="102"/><line x1="90" y1="118" x2="116" y2="118"/></g>
+                  <g>
+                    <rect x="26" y="70.5" width="3" height="6" fill="#e74c3c"/><rect x="31" y="70.5" width="3" height="6" fill="#3498db"/><rect x="36" y="70.5" width="3" height="6" fill="#f1c40f"/><rect x="44" y="70.5" width="3" height="6" fill="#ecf0f1"/>
+                    <rect x="99" y="102.5" width="3" height="6" fill="#9b59b6"/><rect x="104" y="102.5" width="3" height="6" fill="#1abc9c"/><rect x="112" y="102.5" width="3" height="6" fill="#e74c3c"/>
+                    <rect x="93" y="118.5" width="3" height="6" fill="#f1c40f"/><rect x="101" y="118.5" width="3" height="6" fill="#3498db"/>
+                  </g>
+                  <!-- void deck -->
+                  <rect x="14" y="144" width="130" height="14" fill="#5d5a54"/>
+                  <g fill="#d8d0bf"><rect x="18" y="146" width="6" height="12"/><rect x="46" y="146" width="6" height="12"/><rect x="74" y="146" width="6" height="12"/><rect x="102" y="146" width="6" height="12"/><rect x="132" y="146" width="6" height="12"/></g>
+                  <text x="60" y="154" text-anchor="middle" fill="#f5f0e6" font-family="Bahnschrift, Segoe UI, sans-serif" font-size="6" font-weight="700">BLK 177</text>
+                </g>
+
+                <!-- MRT viaduct + train -->
+                <rect x="150" y="122" width="170" height="6" fill="#9aa4a9"/>
+                <g fill="#8a9399"><rect x="170" y="128" width="6" height="30"/><rect x="236" y="128" width="6" height="30"/><rect x="302" y="128" width="6" height="30"/></g>
+                <g>
+                  <rect x="158" y="104" width="150" height="18" rx="6" fill="#eef1f3" stroke="#4e5a60" stroke-width="1"/>
+                  <rect x="158" y="116" width="150" height="3" fill="#c8102e"/>
+                  <g fill="#3a4b55"><rect x="166" y="108" width="12" height="6" rx="1"/><rect x="184" y="108" width="12" height="6" rx="1"/><rect x="202" y="108" width="12" height="6" rx="1"/><rect x="236" y="108" width="12" height="6" rx="1"/><rect x="254" y="108" width="12" height="6" rx="1"/><rect x="272" y="108" width="12" height="6" rx="1"/></g>
+                  <line x1="226" y1="104" x2="226" y2="122" stroke="#4e5a60" stroke-width="1"/>
+                  <path d="M300 104 Q312 106 312 118 L308 122 L300 122Z" fill="#dfe4e7" stroke="#4e5a60" stroke-width="1"/>
+                </g>
+
+                <!-- ground -->
+                <rect x="0" y="158" width="320" height="42" fill="#7fb069"/>
+                <rect x="0" y="158" width="320" height="3" fill="#5f9150"/>
+                <path d="M150 200 L170 158 L196 158 L190 200Z" fill="#c9c1ae"/>
+
+                <!-- dragon playground -->
+                <g>
+                  <rect x="196" y="164" width="104" height="24" rx="4" fill="#e6c98f"/>
+                  <path d="M232 178 v-14 a8 8 0 0 1 16 0 v14 M254 178 v-12 a7 7 0 0 1 14 0 v12 M274 178 v-9 a6 6 0 0 1 12 0 v9" fill="none" stroke="url(#sgMosaic)" stroke-width="7"/>
+                  <rect x="204" y="146" width="26" height="32" rx="4" fill="url(#sgMosaic)"/>
+                  <rect x="210" y="154" width="4" height="4" fill="#2e2e2e"/>
+                  <rect x="200" y="166" width="10" height="4" fill="#c0392b"/>
+                  <g fill="#f1c40f"><rect x="210" y="140" width="3" height="7"/><rect x="216" y="140" width="3" height="7"/><rect x="222" y="140" width="3" height="7"/></g>
+                </g>
+
+                <!-- palms -->
+                <g>
+                  <path d="M160 160 Q158 140 164 124" stroke="#6b4a3a" stroke-width="3" fill="none"/>
+                  <g fill="#2e8b57"><path d="M164 124 q-14 -2 -20 6 q10 -2 20 -6Z"/><path d="M164 124 q14 -4 20 4 q-10 -2 -20 -4Z"/><path d="M164 124 q-4 -12 4 -16 q-2 8 -4 16Z"/><path d="M164 124 q8 -10 16 -8 q-8 4 -16 8Z"/></g>
+                </g>
+
+                <!-- the player -->
+                <g transform="translate(176 172)">
+                  <ellipse cy="10" rx="6" ry="1.8" fill="#000" opacity=".2"/>
+                  <rect x="-3" y="2" width="6" height="8" rx="1" fill="#2b5aa6"/>
+                  <rect x="-4" y="-6" width="8" height="9" rx="2" fill="#c8102e"/>
+                  <circle cy="-10" r="4" fill="#f1c7a8"/>
+                  <path d="M-4 -11 Q0 -16 4 -11Z" fill="#2a2622"/>
+                </g>
+
+                <!-- HUD card like in the game -->
+                <g font-family="Bahnschrift, Segoe UI, sans-serif" font-weight="700">
+                  <rect x="232" y="8" width="80" height="44" rx="6" fill="#fbf6ea" stroke="#2a2622" stroke-width="1.5"/>
+                  <rect x="233" y="9" width="78" height="5" fill="url(#sgTile)"/>
+                  <text x="238" y="23" fill="#2a2622" font-size="6" font-family="Constantia, Georgia, serif">Mon 4 Jan 2027</text>
+                  <text x="238" y="37" fill="#2a2622" font-size="13">07:00 ☀️</text>
+                  <text x="238" y="47" fill="#14633f" font-size="7">S$ 0</text>
+                  <rect x="276" y="41" width="30" height="8" rx="2" fill="#1aa0dc"/>
+                  <text x="291" y="47.5" text-anchor="middle" fill="#fff" font-size="5">EZ‑Link</text>
+                </g>
+
+                <!-- title -->
+                <rect x="0" y="0" width="320" height="6" fill="url(#sgTile)"/>
+                <text x="80" y="27" text-anchor="middle" fill="#fff" font-family="Constantia, Georgia, serif" font-size="22" font-weight="700" letter-spacing="2.5">SINGAPORE</text>
+                <text x="80" y="25" text-anchor="middle" fill="#2a2622" font-family="Constantia, Georgia, serif" font-size="22" font-weight="700" letter-spacing="2.5">SINGAPORE</text>
+                <text x="80" y="35" text-anchor="middle" fill="#c8102e" font-family="Bahnschrift, Segoe UI, sans-serif" font-size="5.5" font-weight="700" letter-spacing="2.4">A HEARTLAND LIFE SIM</text>
+
+                <!-- prompt -->
+                <g transform="translate(176 150)">
+                  <rect x="-24" y="-7" width="48" height="11" rx="5.5" fill="#2a2622"/>
+                  <rect x="-21" y="-5" width="8" height="7" rx="1.5" fill="#d9a521"/>
+                  <text x="-17" y="0.6" text-anchor="middle" fill="#2a2622" font-family="Bahnschrift, sans-serif" font-size="5" font-weight="700">E</text>
+                  <text x="5" y="0.8" text-anchor="middle" fill="#fff" font-family="Corbel, Segoe UI, sans-serif" font-size="5" font-weight="700">Okay lah!</text>
+                </g>
+              </svg>
+              <div class="label-strip"><span class="brand">SAKURABOX</span><span>SBX-005</span></div>
+            </div>
+            <div class="card-info">
+              <div class="row"><span class="game-type">Life sim</span><span class="players">1 player</span></div>
+              <h3 class="game-title">Singapore</h3>
+              <p class="game-description">Move into a 6 × 6 m room in Toa Payoh. Pay rent, find work, eat at hawker centres and ride the MRT across the city.</p>
+              <span class="play-label"><span>Insert cartridge</span><span aria-hidden="true">→</span></span>
+            </div>
+          </a>
 
           <div class="empty">No cartridges in this category yet ✿</div>
         </div>
