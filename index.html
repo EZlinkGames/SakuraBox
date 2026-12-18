@@ -1715,6 +1715,10 @@
         e.preventDefault();
         const href = c.getAttribute('href');
         document.getElementById('loaderTitle').textContent = 'Loading ' + c.querySelector('.game-title').textContent + '…';
+        // signed in to SakuraBox with a name/save code for this game? hand it to the game
+        const gid = ['smash', 'baseball', 'shogi'].find(g => c.classList.contains(g));
+        const who = gid && window.sakuraHandoff ? window.sakuraHandoff(gid) : null;
+        document.querySelector('#loader small').textContent = who ? 'SIGNING IN AS ' + who.toUpperCase() : 'READING CARTRIDGE';
         c.classList.add('inserting');
         if (window.sakuraMusicFade) window.sakuraMusicFade();
         setTimeout(() => document.getElementById('loader').classList.add('show'), 350);
@@ -1892,10 +1896,50 @@
   (function () {
     const KEY = 'sakurabox.accounts', SES = 'sakurabox.session';
     const GAMES = [
-      { id: 'smash',    name: 'MPC Smash',    hint: 'Title screen → Save code' },
-      { id: 'baseball', name: 'MPC Baseball', hint: 'Your account or save code' },
-      { id: 'shogi',    name: 'Shogi Dojo',   hint: 'Your account name, notes' }
+      { id: 'smash',    name: 'MPC Smash',    hint: 'Play MPC Smash once while signed in and your name and save code fill in here by themselves. You can also type them. When you insert the cartridge, you are signed in automatically.' },
+      { id: 'baseball', name: 'MPC Baseball', hint: 'Fills in by itself once MPC Baseball has accounts.' },
+      { id: 'shogi',    name: 'Shogi Dojo',   hint: 'Sign in to Shogi Dojo once and your account name fills in here by itself. It is picked for you when you insert the cartridge.' }
     ];
+    const HAND = 'sakurabox.handoff';
+
+    // the game reads this when it opens and signs you in
+    window.sakuraHandoff = gid => {
+      if (!me) return null;
+      const d = (me.vault || {})[gid] || {};
+      const name = (d.acct || '').trim(), code = (d.code || '').trim();
+      if (!name && !code) return null;
+      try {
+        localStorage.setItem(HAND, JSON.stringify({ v: 1, game: gid, name, code, sakurabox: me.name, at: Date.now() }));
+      } catch (e) { return null; }
+      return name || me.name;
+    };
+    // clean up an old hand-off that a game never picked up
+    try {
+      const h = JSON.parse(localStorage.getItem(HAND));
+      if (h && Date.now() - h.at > 120000) localStorage.removeItem(HAND);
+    } catch (e) {}
+
+    // autofill: each game writes its newest name + save code to "sakurabox.link.<game>"
+    function readLink(gid) {
+      try { return JSON.parse(localStorage.getItem('sakurabox.link.' + gid)); } catch (e) { return null; }
+    }
+    function syncLinks() {
+      const filled = {};
+      if (!me) return filled;
+      me.vault = me.vault || {};
+      GAMES.forEach(g => {
+        const l = readLink(g.id);
+        if (!l || (!l.name && !l.code)) return;
+        const d = Object.assign({}, me.vault[g.id]);
+        let changed = false;
+        if (l.name && d.acct !== l.name) { d.acct = l.name; changed = true; }
+        if (l.code && d.code !== l.code) { d.code = l.code; changed = true; }
+        if (changed) { me.vault[g.id] = d; filled[g.id] = true; }
+        else filled[g.id] = 'same';
+      });
+      store();
+      return filled;
+    }
     const $ = id => document.getElementById(id);
     const enc = new TextEncoder(), dec = new TextDecoder();
     const subtle = window.crypto && crypto.subtle;
@@ -1979,16 +2023,19 @@
         : 'You are signed in until you close this tab.';
 
       const v = $('vault'); v.innerHTML = '';
+      const filled = syncLinks();
       GAMES.forEach(g => {
         const d = me.vault[g.id] || {};
         const box = document.createElement('div'); box.className = 'box';
         box.innerHTML =
           '<b></b><p></p><div class="vault-grid">' +
           '<label class="field">Name in this game<input data-k="acct"></label>' +
-          '<label class="field">Save code / notes<textarea data-k="code" style="min-height:44px"></textarea></label></div>' +
+          '<label class="field">Save code<textarea data-k="code" style="min-height:44px"></textarea></label></div>' +
           '<div class="row-btns"><button class="btn" data-copy>📋 Copy save code</button></div>';
         box.querySelector('b').textContent = g.name;
-        box.querySelector('p').textContent = g.hint;
+        box.querySelector('p').textContent =
+          filled[g.id] === true ? '✓ Filled in automatically from ' + g.name + '.' :
+          filled[g.id] === 'same' ? '✓ Up to date with ' + g.name + '.' : g.hint;
         box.querySelectorAll('[data-k]').forEach(inp => {
           inp.value = d[inp.dataset.k] || '';
           inp.addEventListener('input', () => {
@@ -2110,6 +2157,10 @@
     const sid = getSession();
     if (sid && accounts[sid]) { me = accounts[sid]; me.vault = me.vault || {}; }
     render();
+
+    // refresh the autofill when you come back from a game, or a game saves in another tab
+    addEventListener('pageshow', () => { if (me) render(); });
+    addEventListener('storage', e => { if (me && e.key && e.key.startsWith('sakurabox.link.')) render(); });
   })();
   </script>
 </body>
